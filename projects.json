@@ -878,6 +878,12 @@
       "description": "Nearest-neighbour search over vectors with an HNSW index, optional 8-bit quantization and saving to disk."
     },
     {
+      "name": "blood-i18n",
+      "category": "Libraries",
+      "url": "https://github.com/FernandoX7/blood-i18n",
+      "description": "Pure-Blood internationalization library (caps: [], zero FFI, 0-import WebAssembly) for plurals, exact currencies, dates, units, RTL, Unicode MessageFormat 2.0, and XSS-safe HTML."
+    },
+    {
       "name": "blood-inertia",
       "category": "Libraries",
       "url": "https://github.com/logres-io/blood-inertia",
