@@ -39,7 +39,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/Hona/marrow"><img src="https://raw.githubusercontent.com/Hona/marrow/HEAD/assets/brand/marrow-icon-256.png" width="96" height="96" alt=""></a><br>
 <a href="https://github.com/Hona/marrow"><b>Marrow</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="78 stars"> <b>78</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=90547b37409b" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=cfd28df9e4b4" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.3.27</code> today</sub><br>
 <sub>A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric.</sub>
 </td>
@@ -234,7 +234,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/nicosuave/iceblood"><img src="https://github.com/nicosuave.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/nicosuave/iceblood"><b>Iceblood</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="40 stars"> <b>40</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/iceblood.png?v=f2db335dc469" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/iceblood.png?v=464cc6c742d4" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.4.2</code> today</sub><br>
 <sub>Analytical SQL query engine for Apache Iceberg tables on object storage, written in Blood.</sub>
 </td>
@@ -333,7 +333,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/ryuzcorp/blade"><img src="https://raw.githubusercontent.com/ryuzcorp/blade/HEAD/docs/logo.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/ryuzcorp/blade"><b>BLADE</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="36 stars"> <b>36</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=4541caa36ec0" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blade.png?v=8c0f5138f6f7" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>A proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps in PsychoScript, on one machine or on several sharing an S3 bucket.</sub>
 </td>
 </tr>
@@ -405,7 +405,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/saadel/blood-react-compiler"><b>blood-react-compiler</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="5 stars"> <b>5</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-react-compiler.png?v=47d32f0ba728" height="32" alt="Commits per day over the last 28 days"><br>
-<sub><code>v0.7.0</code> 1d ago</sub><br>
+<sub><code>v0.7.0</code> 2d ago</sub><br>
 <sub>Memoizes React components automatically, like the React Compiler, with a Vite plugin and a browser playground.</sub>
 </td>
 </tr>
@@ -486,7 +486,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/gambit-agent/gambit"><img src="https://github.com/gambit-agent.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/gambit-agent/gambit"><b>Gambit</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="40 stars"> <b>40</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/gambit.png?v=8afabb3c4786" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/gambit.png?v=1d8835ed51f2" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.30.0</code> today</sub><br>
 <sub>A coding agent for the terminal that works with hosted or local models, runs teams of agents, and can undo a message together with the file changes it caused.</sub>
 </td>
@@ -639,7 +639,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/eznix86/undermind"><img src="https://raw.githubusercontent.com/eznix86/undermind/HEAD/art/logo.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/eznix86/undermind"><b>undermind</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="1 star"> <b>1</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/undermind.png?v=966468dc1ce6" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/undermind.png?v=23171988e485" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.1</code> 1d ago</sub><br>
 <sub>A process manager that runs a Procfile and cron jobs from one binary, restarts single processes on demand, and reaps zombies as PID 1 in containers.</sub>
 </td>
@@ -737,7 +737,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/switchblade"><img src="https://github.com/anomalyco.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/switchblade"><b>Switchblade</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="753 stars"> <b>753</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="759 stars"> <b>759</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/switchblade.png?v=0512a3b7eea0" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.20</code> today</sub><br>
 <sub>Anomaly&#x27;s keyboard launcher for macOS, Windows and Linux: open apps, find files, search the clipboard and get quick answers.</sub>
@@ -883,7 +883,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/luiscleto/bloodbender"><img src="https://github.com/luiscleto.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/luiscleto/bloodbender"><b>bloodbender</b></a><br>
 <img src="assets/drops/drop-dried.png" height="44" align="middle" alt="2 stars"> <b>2</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bloodbender.png?v=dc69d8c9b87c" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/bloodbender.png?v=e5162505ad8c" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Minesweeper with a no-guess assist, interface included. Playable in the browser at cleto.dev/bloodbender.</sub>
 </td>
 <td align="center" valign="top" width="33%">
@@ -930,7 +930,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <a href="https://github.com/Hona/marrow"><img src="https://raw.githubusercontent.com/Hona/marrow/HEAD/assets/brand/marrow-icon-256.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Hona/marrow"><b>Marrow</b></a><br>
 <img src="assets/drops/drop-dark.png" height="44" align="middle" alt="78 stars"> <b>78</b><br>
-<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=90547b37409b" height="32" alt="Commits per day over the last 28 days"><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/marrow.png?v=cfd28df9e4b4" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.3.27</code> today</sub><br>
 <sub>A standalone Minecraft mod loader that attaches to unmodified vanilla Minecraft, with sandboxed mods and no Forge or Fabric.</sub>
 </td>
@@ -1021,7 +1021,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/orhun/batatui"><img src="https://github.com/orhun.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/orhun/batatui"><b>Batatui</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="119 stars"> <b>119</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="120 stars"> <b>120</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/batatui.png?v=dbb95b0e576c" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.1.1</code> 1d ago</sub><br>
 <sub>An experimental port of Ratatui for building terminal user interfaces, with widget examples and demo apps.</sub>
@@ -1046,7 +1046,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/erkamyaman/blood-native"><img src="https://raw.githubusercontent.com/erkamyaman/blood-native/HEAD/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/erkamyaman/blood-native"><b>Blood Native</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="638 stars"> <b>638</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="639 stars"> <b>639</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-native.png?v=44d6cd42680c" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.2.2</code> 3d ago</sub><br>
 <sub>An early alpha library for iOS and Android apps in Blood. It draws real native views through React Native&#x27;s renderer, and Expo runs and builds the app.</sub>
@@ -1271,7 +1271,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/blood-web"><img src="https://github.com/anomalyco.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/blood-web"><b>blood-web</b></a><br>
-<img src="assets/drops/drop-red.png" height="44" align="middle" alt="312 stars"> <b>312</b><br>
+<img src="assets/drops/drop-red.png" height="44" align="middle" alt="317 stars"> <b>317</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood-web-2.png?v=d3c030561752" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Anomaly&#x27;s experimental web framework: static pages, server rendering and WebAssembly islands, all written in Blood.</sub>
 </td>
@@ -1812,7 +1812,7 @@ A curated list of apps, libraries, tools, games and articles for the [Blood prog
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/anomalyco/blood"><img src="assets/blood-mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/anomalyco/blood"><b>Blood</b></a><br>
-<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="26.9k stars"> <b>26.9k</b><br>
+<img src="assets/drops/drop-bright.png" height="44" align="middle" alt="27k stars"> <b>27k</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-blood/assets/charts/blood.png?v=94a2571765b5" height="32" alt="Commits per day over the last 28 days"><br>
 <sub><code>v0.0.28</code> today</sub><br>
 <sub>The official repository: the self-hosting compiler, standard library, first-party packages and apps, and the issue tracker.</sub>
